@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Каталог — SmartShop</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .catalog-hero {
+            background: linear-gradient(135deg, #ff6b35 0%, #f7931e 100%);
+            color: white;
+            padding: 50px 20px;
+            text-align: center;
+            border-radius: 12px;
+            margin-bottom: 30px;
+        }
+        .filters {
+            display: flex;
+            gap: 15px;
+            margin-bottom: 30px;
+            flex-wrap: wrap;
+            align-items: center;
+        }
+        .filters input, .filters select {
+            padding: 10px;
+            border: 2px solid #e0e0e0;
+            border-radius: 6px;
+            font-size: 1em;
+        }
+    </style>
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="logo"><span>📱 SmartShop</span></div>
+        <nav class="main-nav">
+            <ul>
+                <li><a href="index.html">Главная</a></li>
+                <li><a href="about.html">О нас</a></li>
+                <li><a href="catalog.html" class="active">Каталог</a></li>
+                <li><a href="gallery.html">Галерея</a></li>
+                <li><a href="contacts.html">Контакты</a></li>
+            </ul>
+        </nav>
+        <button id="theme-toggle" class="theme-btn" aria-label="Переключить тему">🌙</button>
+    </header>
+
+    <main>
+        <section class="catalog-hero">
+            <h1>Каталог смартфонов</h1>
+            <p>Более 500 моделей от ведущих мировых брендов</p>
+        </section>
+
+        <!-- ✅ Фильтры и поиск -->
+        <section class="filters">
+            <input type="text" id="search-input" placeholder="🔍 Поиск по названию...">
+            <select id="brand-filter">
+                <option value="all">Все бренды</option>
+                <option value="apple">Apple</option>
+                <option value="samsung">Samsung</option>
+                <option value="xiaomi">Xiaomi</option>
+                <option value="google">Google</option>
+            </select>
+        </section>
+
+        <!-- ✅ Контейнер для динамической загрузки товаров -->
+        <section id="products-container" class="products-grid"></section>
+
+        <!-- ✅ Калькулятор рассрочки -->
+        <aside class="promo-aside" style="background: linear-gradient(135deg, #1e3c72, #2a5298);">
+            <h3>🧮 Калькулятор рассрочки</h3>
+            <label for="calc-price" style="color: white; display: block; margin: 10px 0;">Цена товара (₽):</label>
+            <input type="number" id="calc-price" placeholder="Например, 99990" style="width: 100%; padding: 8px; border-radius: 6px; border: none;">
+            <label for="calc-months" style="color: white; display: block; margin: 10px 0;">Срок (месяцев):</label>
+            <input type="number" id="calc-months" min="3" max="24" value="12" style="width: 100%; padding: 8px; border-radius: 6px; border: none;">
+            <p id="calc-result" style="color: white; font-weight: bold; margin-top: 15px; font-size: 1.2em;"></p>
+        </aside>
+    </main>
+
+    <footer class="site-footer">
+        <h3>Контакты</h3>
+        <ul>
+            <li>📞 <a href="tel:+74951234567">+7 495 123-45-67</a></li>
+            <li>✉️ <a href="mailto:info@smartshop.ru">info@smartshop.ru</a></li>
+            <li>📍 Москва, ТЦ «Авиапарк», 3 этаж</li>
+        </ul>
+        <dl>
+            <dt>Режим работы:</dt>
+            <dd>Пн-Пт: 10:00 — 22:00</dd>
+            <dd>Сб-Вс: 11:00 — 21:00</dd>
+        </dl>
+        <p>&copy; 2026 SmartShop. Все права защищены.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

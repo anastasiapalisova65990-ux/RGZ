@@ -1,0 +1,50 @@
+[
+    {
+        "id": 1,
+        "name": "iPhone 17 Pro",
+        "brand": "apple",
+        "price": 99990,
+        "image": "images/iphone.jpg",
+        "specs": "256 ГБ • A19 Pro • 6.1\""
+    },
+    {
+        "id": 2,
+        "name": "Samsung Galaxy S26 Ultra",
+        "brand": "samsung",
+        "price": 89990,
+        "image": "images/samsung.jpg",
+        "specs": "512 ГБ • Snapdragon 8 Gen 4 • 6.8\""
+    },
+    {
+        "id": 3,
+        "name": "Xiaomi 16 Ultra",
+        "brand": "xiaomi",
+        "price": 69990,
+        "image": "images/xiaomi.jpg",
+        "specs": "1 ТБ • Snapdragon 8 Gen 4 • 6.73\""
+    },
+    {
+        "id": 4,
+        "name": "Google Pixel 10 Pro",
+        "brand": "google",
+        "price": 79990,
+        "image": "images/google-pixel.jpg",
+        "specs": "256 ГБ • Tensor G5 • 6.3\""
+    },
+    {
+        "id": 5,
+        "name": "iPhone 17 Pro Max",
+        "brand": "apple",
+        "price": 119990,
+        "image": "images/iphone.jpg",
+        "specs": "512 ГБ • A19 Pro • 6.7\""
+    },
+    {
+        "id": 6,
+        "name": "Samsung Galaxy Z Fold 7",
+        "brand": "samsung",
+        "price": 149990,
+        "image": "images/samsung.jpg",
+        "specs": "512 ГБ • Складной • 7.6\""
+    }
+]
